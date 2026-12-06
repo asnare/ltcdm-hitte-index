@@ -1,3 +1,8 @@
+> [!WARNING]
+> This project (including its data) is no longer updated or maintained.
+
+---
+
 Heat Index: LTC de Meent
 ========================
 
